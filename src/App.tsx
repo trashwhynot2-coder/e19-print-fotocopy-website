@@ -1,6 +1,6 @@
 import { type FormEvent, useEffect, useState } from "react";
 
-const BUSINESS_WHATSAPP = "";
+const BUSINESS_WHATSAPP = "6281319750367";
 
 const orderServices = [
   "Print digital",
